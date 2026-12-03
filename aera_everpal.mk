@@ -14,3 +14,8 @@ AERA_FL_PATH1 := /system/flashlight
 
 # Use the installed ROM's MediaTek WLAN stack on demand.
 AERA_ENABLE_WLAN := 1
+
+# Settings in /metadata/AERA: survive Format Data and still load if decryption fails.
+# Misc (logs, OTA backups) stays on /sdcard/AERA; /metadata is too small for it.
+AERA_SETTINGS_ROOT_DIRECTORY := /metadata
+AERA_MISCELLANEOUS_ROOT_DIRECTORY := /sdcard

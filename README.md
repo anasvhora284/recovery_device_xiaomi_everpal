@@ -43,7 +43,7 @@ a recovery vibrator HAL (`vibrator/`), real battery percentage, and proper micro
 
 ## Tested
 
-On **evergo** only — **evergreen** and **opal** are untested, testers welcome.
+On **evergo** (table below) and **evergreen** (confirmed working by several users). **opal** is untested — testers welcome.
 
 | ROM | Base | OrangeFox | PitchBlack |
 |---|---|---|---|
@@ -51,7 +51,7 @@ On **evergo** only — **evergreen** and **opal** are untested, testers welcome.
 | Infinity X 4.1 | Android 17 | ✅ install, boot, decrypt, ROM sideload | ✅ install, boot, decrypt |
 | ColorOS V2 (port) | Android 16 | ✅ install, boot | ✅ install, boot |
 | Cryo OS 2.2 EU (HyperOS port) | HyperOS firmware | ✅ install, boot | not tested |
-| MemeOS (MIUI 14 port) | Android 13 | ❌ decrypts, but **doesn't boot after install** — investigating | not tested |
+| MemeOS (MIUI 14 port) | Android 13 | ❌ decrypts, but **doesn't boot after installer zip** — investigating | not tested |
 
 ROMs boot SELinux **Enforcing** with the recovery installed.
 
